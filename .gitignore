@@ -1,0 +1,12 @@
+.env
+.env.*
+outputs/
+runtime_upload/
+runtime_uploads/
+__delete__.txt
+INTEGRATION_GUIDE.md
+src/PRODUCTION_DELIVERY_REPORT.md
+src/PRODUCTION_IMPLEMENTATION_COMPLETE.md
+src/SESSION_4_SUMMARY.md
+**/__pycache__/
+*.pyc
